@@ -7,6 +7,8 @@ Video Broadcasting Plattform
   * Kategorisieren (Kurs, Video, Techie Lunch)
   * Tagging
 
+* Simple Suche nach Videos nach den Kriterien Name und Tags
+
 * Video anschauen
   * bei Kurs mit Playlist
   * Fortschritt speichern
